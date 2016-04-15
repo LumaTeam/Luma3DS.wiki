@@ -8,4 +8,4 @@ If you're using an arm9loaderhax intermediate loader to load AuReiNand (such as 
 - On Windows just drag the ARN .bin on top of the program, and write the path.
 - On the other operating systems you need to use the tool from a terminal (type ./pathchanger, followed by a space and drag the .bin on top of the terminal).
 
-If you have AuReiNand as randomloader/default.bin, just type: randomloader/default.bin.
+As an example, if you have AuReiNand as randomloader/default.bin, just type: randomloader/default.bin.
