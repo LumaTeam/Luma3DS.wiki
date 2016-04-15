@@ -26,4 +26,4 @@ If the option is disabled, the **EmuNAND FIRM** will be assumed to be newer or e
 
 - **Show GBA boot screen in patched AGB_FIRM**: Shows the original GBA boot animation when you launch a GBA game.
 
-- **Enable splash screen with no screen-init**: Allows a **splash screen** to be displayed if you have a fork of A9LH with no screen init. Leaving it off makes the boot completely silent and "stock-like".
+- **Enable splash screen with no screen-init**: Allows a **splash screen** (refer to the [Other features and notes](https://github.com/AuroraWright/AuReiNand/wiki/Other-features-and-notes) page) to be displayed if you have a fork of A9LH with no screen init. Leaving it off makes the boot completely silent and "stock-like".
