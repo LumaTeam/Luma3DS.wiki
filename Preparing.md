@@ -1,6 +1,6 @@
 - If using Arm9LoaderHax, unpack the **arm9loaderhax.bin** to the root of the SD card.
 - Else copy **AuReiNand.dat** and the **3ds** folder to the root of the SD card. If using menuhax and you **don't** wish to use a boot manager (such as BootCtr and CtrBootManager), you can use the **boot.3dsx** from the menuhax folder. Copy it to the root of the SD.
-In all cases, copy the **(empty) aurei folder** to the root of the SD card.
+- In all cases, copy the **(empty) aurei folder** to the root of the SD card.
 
 By default, AuReiNand doesn't need a firmware file, since it reads them from the 3DS's internal memory (NAND). However, NTR CFW isn't compatible with the firmware used by system version 10.4 onwards, so if you need to use it you must provide a compatible firmware.bin for the CFW to load from the SD card. You can find NTR-compatible firmware.bins in [this archive]('http://www70.zippyshare.com/v/Fbj6n1vB/file.html'). Please note that New and Old 3DSes have **different firmwares**! Pick the one for your console from inside the archive, and copy it inside the aurei folder.
 
