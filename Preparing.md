@@ -9,3 +9,4 @@ If you're using an arm9loaderhax intermediate loader to load AuReiNand (such as 
 - On the other operating systems you need to use the tool from a terminal (type ./pathchanger, followed by a space and drag the .bin on top of the terminal).
 
 As an example, if you have AuReiNand as randomloader/default.bin, just type: randomloader/default.bin.
+testing
