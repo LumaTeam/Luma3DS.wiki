@@ -1,5 +1,5 @@
 ![Logo](https://raw.githubusercontent.com/AuroraWright/AuReiNand/master/icon.png)  
 [Installation and Upgrade](https://github.com/AuroraWright/AuReiNand/wiki/Installation-and-Upgrade)  
-[Options and usage](https://github.com/AuroraWright/AuReiNand/wiki/Options-and-usage)  
-[Other features and notes](https://github.com/AuroraWright/AuReiNand/wiki/Other-features-and-notes)  
+[Options and Usage](https://github.com/AuroraWright/AuReiNand/wiki/Options-and-usage)  
+[Other Features and Notes](https://github.com/AuroraWright/AuReiNand/wiki/Other-features-and-notes)  
 [Credits](https://github.com/AuroraWright/AuReiNand/wiki/Credits)  
