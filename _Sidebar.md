@@ -1,5 +1,5 @@
 ![Logo](https://raw.githubusercontent.com/AuroraWright/AuReiNand/master/icon.png)  
-[Preparing](https://github.com/AuroraWright/AuReiNand/wiki/Preparing)  
+[Installation](https://github.com/AuroraWright/AuReiNand/wiki/Installation)  
 [Upgrading from Older Versions](https://github.com/AuroraWright/AuReiNand/wiki/Upgrading-from-Older-Versions)
 [Options and usage](https://github.com/AuroraWright/AuReiNand/wiki/Options-and-usage)  
 [Other features and notes](https://github.com/AuroraWright/AuReiNand/wiki/Other-features-and-notes)  
