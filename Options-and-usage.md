@@ -59,6 +59,7 @@ If you want to open the configuration menu again, simply hold the **SELECT** but
 ---
 
 - **Use developer UNITINFO**: This makes the console be reported as an official development unit to the OS and applications. This makes debug options appear in the "An error has occurred" screen, and also allows you to run certain developer-unit system software on a retail console.
+**This will block eShop from launching!**
 
 ---
 
