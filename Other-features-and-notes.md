@@ -29,7 +29,7 @@ How to use:
 **File names shouldn't be longer than 13 characters, including the ".bin" part, or it will not work.**
 
 `def_NAME.bin` gets launched by holding the **START** button or if chosen payload doesn't exist, for the others you need to hold their corresponding button.  
-For the r_NAME.bin and select_NAME.bin you need to press **L+R** and **L+SELECT** on boot respectively.  
+For the `r_NAME.bin` and `select_NAME.bin` you need to press **L+R** and **L+SELECT** on boot respectively.  
 If you're using a non-screen-init version of A9LH, it will be done automatically before launching the payload.
 
 ---
