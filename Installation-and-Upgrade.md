@@ -33,7 +33,7 @@ Pick the correct folder for your device, and copy it to **aurei** folder.
 
 ---
 
-## Fixing GBA/DSiWare issues
+## Fixing GBA/DSiWare/"Extended Memory Games" issues
 
 If you're using a bootmanager (bootctr9, ctrbootmanager9, arm9select, etc.) to load ARN, you won't be able to play GBA/DSiWare games, or certain games that need more RAM on the device (such as Super Smash Bros).
 
