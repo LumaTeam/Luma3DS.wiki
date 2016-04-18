@@ -19,7 +19,7 @@ How to use:
 `<button>_<name>.bin` can be as follows: 
 - `x_NAME.bin`
 - `y_NAME.bin`
-- `sel_NAME.bin _(for SELECT)_`
+- `sel_NAME.bin (for SELECT)`
 - `r_NAME.bin`
 - `right_NAME.bin`
 - `left_NAME.bin`
