@@ -50,7 +50,7 @@ This also makes you be able to always safely perform a system update from A9LH.
 
 ## Session persistency
 When a soft (or "MCU") reboot happens (like exiting from System Settings), AuReiNand will remember and force the last used boot mode. This is to easily keep staying on the NAND you booted.  
-To override this, just hold A (which is equivalent to not pressing anything on a fresh boot), or the desired button(s) for other ARM9 payloads.
+To override this, just hold A (which is equivalent to not pressing anything on a fresh boot), or the desired button(s) for other boot options/ARM9 payloads.
 
 ---
 
