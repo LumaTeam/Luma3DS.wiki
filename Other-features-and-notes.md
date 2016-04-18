@@ -19,14 +19,12 @@ How to use:
 `<button>_<name>.bin` can be as follows: 
 - `x_NAME.bin`
 - `y_NAME.bin`
-- `select_NAME.bin`
+- `sel_NAME.bin (for SELECT)`
 - `r_NAME.bin`
 - `right_NAME.bin`
 - `left_NAME.bin`
 - `up_NAME.bin`
 - `down_NAME.bin`
-
-**File names shouldn't be longer than 13 characters, including the ".bin" part, or it will not work.**
 
 `def_NAME.bin` gets launched by holding the **START** button or if chosen payload doesn't exist, for the others you need to hold their corresponding button.  
 For the `r_NAME.bin` and `select_NAME.bin` you need to press **L+R** and **L+SELECT** on boot respectively.  
