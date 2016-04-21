@@ -48,7 +48,7 @@ If you want to open the configuration menu again, simply hold the **SELECT** but
     - Create a folder named **locales** inside aurei/
     - Create a .txt file with game's **title id** as the name (look them up on **www.3dsdb.com**). 
     - Inside the file,
-         - Put **3 characaters for the region** ("JPN", "USA", "EUR", "AUS", "CHN", "KOR", "TWN")
+         - Put **3 characters for the region** ("JPN", "USA", "EUR", "AUS", "CHN", "KOR", "TWN")
          - Put **an empty space**
          - Put **2 characters for the language** ("JP", "EN", "FR", "DE", "IT", "ES", "ZH", "KO", "NL", "PT", "RU", "TW"). 
  - For example, to play Pokémon™ Y in Japanese language and region: 
