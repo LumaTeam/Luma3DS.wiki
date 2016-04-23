@@ -1,12 +1,12 @@
 ## Installing
 
-![ZIP Contents](http://i.imgur.com/fuFTzCG.png)
+![ZIP Contents](http://i.imgur.com/R7HrTkr.png)
 
 Copy the files/folders to the root of your SD, depending on your situation:
 - Green and Blue for A9LH
 - Green and Pink for Menuhax/Browserhax/Any other *hax.
 
-You _MUST_ copy **luma** (green) folder to the root of your SD.
+You _MUST_ copy the **luma** (green) folder to the root of your SD.
 
 Starting from Luma3DS 5.0, you don't need firmware.bin anymore.  
 To use NTR, you need firmware.bin from [this archive](http://www70.zippyshare.com/v/Fbj6n1vB/file.html).  
