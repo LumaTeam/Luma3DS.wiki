@@ -37,7 +37,7 @@ Pick the correct folder for your device, and copy it to the **luma** folder.
 
 ## Fixing GBA/DSiWare/"Extended Memory Games" issues
 
-If you're using a bootmanager (bootctr9, ctrbootmanager9, arm9select, etc.) to load ARN, you won't be able to play GBA/DSiWare games, or certain games that need more RAM on the device (such as Super Smash Bros).
+If you're using a bootmanager (bootctr9, ctrbootmanager9, arm9select, etc.) to load Luma3DS, you won't be able to play GBA/DSiWare games, or certain games that need more RAM on the device (such as Super Smash Bros).
 
 You can disable your boot loader, or you can use the "pathchanger" program, provided for Windows, Linux and Mac OS.
 - On Windows just drag the Luma3DS .bin on top of the program, and write the path.
