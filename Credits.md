@@ -8,4 +8,5 @@
 - @yifanlu wrote the 3ds_injector loader replacement, which is bundled in the CFW and allows for ARM11 userland patching.
 - Gelex from #cakey who helped me debugging a very nasty bug in the early stages of 5.0 development.
 - @TuxSH for all his work and @Steveice10 for the UNITINFO patch.
+- squee666/izy made the new icon for the project.
 - Everyone who supports the project and helps fixing bugs!
