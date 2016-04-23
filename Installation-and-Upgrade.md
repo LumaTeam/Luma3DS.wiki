@@ -14,20 +14,21 @@ Pick the correct folder for your device, and copy it to the **luma** folder.
 
 ---
 
-## Upgrading to 5.1.1 from 4.3 or older
+## Upgrading from 4.3 or older
 
 1. Follow the Installation section on this page
-1. _(Optional)_ If you're upgrading from 3.9 or older, move the contents of `SD:/rei/` to `SD:/luma/`
-1. _(Optional)_ If you're upgrading from 3.9 or newer to 5.2, move the contents of `SD:/aurei/` to `SD:/luma/`
+1. If you're upgrading from 3.9 or older, move the contents of `SD:/rei/` to `SD:/luma/`
+1. If, instead, you're upgrading from 3.10 or newer, move the contents of `SD:/aurei/` to `SD:/luma/`
 1. Remove anything other than "payloads" folder in `SD:/luma/`
 1. _(Optional)_ Rename your `<button>.bin` to `<button>_<name>.bin` (e.g. y_uncart.bin)
 1. _(Optional)_ Rename your `default.bin` to `def_<payloadname>.bin` (e.g. def_d9.bin)
 1. Boot.
 1. Reconfigure.
 
-## Upgrading to 5.1.1 from 5.0
+## Upgrading from 5.0
 
 1. Follow the Installation section on this page
+1. Move the contents of `SD:/aurei/` to `SD:/luma/`
 1. _(Optional)_ Rename your `<button>.bin` to `<button>_<name>.bin`. (e.g. y_uncart.bin)
 1. _(Optional)_ Rename your `default.bin` to `def_<payloadname>.bin`. (e.g. def_d9.bin)
 1. Boot.
