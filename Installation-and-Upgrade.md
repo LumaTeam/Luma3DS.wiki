@@ -10,7 +10,7 @@ You _MUST_ copy the **luma** (green) folder to the root of your SD.
 
 Starting from Luma3DS 5.0, you don't need firmware.bin anymore.  
 To use NTR, you need firmware.bin from [this archive](http://www70.zippyshare.com/v/Fbj6n1vB/file.html).  
-Pick the correct folder for your device, and copy it to **luma** folder.
+Pick the correct folder for your device, and copy it to the **luma** folder.
 
 ---
 
