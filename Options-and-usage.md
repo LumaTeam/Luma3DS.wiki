@@ -1,7 +1,7 @@
 If you are booting Luma3DS for the first time, you will be greeted with the configuration menu.  
 If you want to open the configuration menu again, simply hold the **SELECT** button 
 
-![Config menu](https://vgy.me/aBN7MV.png)
+![Config menu](https://vgy.me/k5OlMo.png)
 
 ## Options:
 
