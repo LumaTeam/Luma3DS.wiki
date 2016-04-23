@@ -1,4 +1,4 @@
-![Logo](http://i.imgur.com/aePFDfn.png)  
+![Logo](http://i.imgur.com/WULzGmh.png)  
 [Installation and Upgrade](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-Upgrade)  
 [Options and Usage](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage)  
 [Other Features and Notes](https://github.com/AuroraWright/Luma3DS/wiki/Other-features-and-notes)  
