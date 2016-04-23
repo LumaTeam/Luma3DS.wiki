@@ -5,7 +5,7 @@
 - @dark-samus, @b1l1s, @Normmatt, @delebile and other contributors figured out screen init.
 - @mid-kid of CakesFW wrote the string/character printing code.
 - @Steveice10, @TuxSH, and others found the AGB and TWL FIRM patches.
-- @yifanlu wrote the 3ds_injector loader replacement, which is bundled in the CFW and allows ARM11 userland patching.
+- @yifanlu wrote the 3ds_injector loader replacement, which is bundled in the CFW and allows for ARM11 userland patching.
 - Gelex from #cakey who helped me debugging a very nasty bug in the early stages of 5.0 development.
 - @TuxSH for all his work and @Steveice10 for the UNITINFO patch.
 - Everyone who supports the project and helps fixing bugs!
