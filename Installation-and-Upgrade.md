@@ -14,7 +14,7 @@ Pick the correct folder for your device, and copy it to the **luma** folder.
 
 ---
 
-## Upgrading from 4.3 or older
+## Upgrading from ARN 4.3 or older
 
 1. Follow the Installation section on this page
 1. If you're upgrading from 3.9 or older, move the contents of `SD:/rei/` to `SD:/luma/`
@@ -25,12 +25,17 @@ Pick the correct folder for your device, and copy it to the **luma** folder.
 1. Boot.
 1. Reconfigure.
 
-## Upgrading from 5.0
+## Upgrading from ARN 5.0
 
 1. Follow the Installation section on this page
 1. Move the contents of `SD:/aurei/` to `SD:/luma/`
 1. _(Optional)_ Rename your `<button>.bin` to `<button>_<name>.bin`. (e.g. y_uncart.bin)
 1. _(Optional)_ Rename your `default.bin` to `def_<payloadname>.bin`. (e.g. def_d9.bin)
+1. Boot.
+
+## Upgrading from ARN 5.1.2 to Luma3DS
+1. Rename `SD:/aurei/` folder to `SD:/luma/`
+1. Put the new files according to the image above, except for `luma` folder.
 1. Boot.
 
 ---
