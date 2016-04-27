@@ -1,7 +1,7 @@
 If you are booting Luma3DS for the first time, you will be greeted with the configuration menu.  
 If you want to open the configuration menu again, simply hold the **SELECT** button 
 
-![Config menu](https://vgy.me/k5OlMo.png)
+![Config menu](https://vgy.me/bXJBuH.png)
 
 ## Options:
 
@@ -55,11 +55,6 @@ If you want to open the configuration menu again, simply hold the **SELECT** but
     - Create `0004000000055E00.txt`
     - Put in `JPN JP`
     - Save
-
----
-
-- **Use developer UNITINFO**: This makes the console be reported as an official development unit to the OS and applications. This makes debug options appear in the "An error has occurred" screen, and also allows you to run certain developer-unit system software on a retail console.
-**This will block eShop from launching!**
 
 ---
 
