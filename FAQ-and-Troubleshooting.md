@@ -13,7 +13,7 @@ Thankfully there's a method for cleaning your CTRNAND (at least the parts requir
 
 1. Get the NTR FIRMs package from [here](http://www70.zippyshare.com/v/Fbj6n1vB/file.html) and the NAND FIRMs package from [here](http://www56.zippyshare.com/v/TagKBxrI/file.html)
 2. Copy the `firmware.bin` file for O3DS from the NTR FIRMs package to the `luma` folder
-3. From the NAND FIRMs package, copy `O3DS NATIVE90.cia` (if your NAND is 9.0/9.2) or `O3DS NATIVE104.cia` (if your NAND is updated to the latest version) to the SD card, plus `O3DS AGB.cia` and `O3DS TWL.cia` to the SD card
+3. From the NAND FIRMs package, copy `O3DS NATIVE90.cia` (if your NAND is 9.0/9.2) or `O3DS NATIVE104.cia` (if your NAND is updated to the latest version), plus `O3DS AGB.cia` and `O3DS TWL.cia` to the SD card
 4. Hold the **SELECT** button to open the Luma3DS configuration menu and make sure the **SysNAND is updated** option is turned on if you are fixing SysNAND and viceversa, and press START to reboot; if **not** booting from A9LH boot Luma3DS again
 5. Open your favorite cia installer (the guide has been tested successfully with **FBI 2.1**). If you don't have one, it's outside the scope of this guide, look on GBATemp to check how to get your first cia installed
 6. Install the .cia files you copied in step 3
