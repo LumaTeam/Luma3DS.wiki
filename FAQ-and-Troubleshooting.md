@@ -8,7 +8,7 @@ Your payload is out of date. You can get the latest version for Decrypt9/EmuNAND
 
 ## I get a black screen on boot with an Old3DS which was downgraded from the Gateway menu in the past
 
-If your Old3DS/Old3DS XL was downgraded to 4.5 from the Gateway menu in the past, your CTRNAND has leftovers from one or more previous FIRMs, and this causes issues with the CTRNAND code. This is not an issue with Luma itself, but rather with the GW downgrade process which doesn't do any cleanup.
+If your Old3DS/Old3DS XL was downgraded to 4.5 from the Gateway menu in the past, your CTRNAND has leftovers from one or more previous FIRMs, and this causes issues with the CTRNAND code. This is not an issue with Luma itself, but rather with the GW downgrade process which doesn't do any cleanup and leaves CTRNAND in a messy state.
 Thankfully there's a method for cleaning your CTRNAND (at least the parts required by Luma3DS to operate normally):
 
 1. Get the NTR FIRMs package from [here](http://www70.zippyshare.com/v/Fbj6n1vB/file.html) and the NAND FIRMs package from [here](http://www56.zippyshare.com/v/TagKBxrI/file.html)
