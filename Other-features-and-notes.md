@@ -34,13 +34,15 @@ If you're using a non-screen-init version of A9LH, it will be done automatically
 
 ---
 
-## Signature Check Patching
-Luma3DS always patches signature checks. This allows **region-free** to work **without** the need of NTR CFW or pre-patched Home Menu or NS CIAs.  
+## Standard features
+Luma3DS always patches signature checks. 
 
-If you're not booting a 9.0/9.2 NAND, the FIRM reboot patch is applied to make these work:
+If you're not booting a 9.0/9.2 NAND, the FIRM reboot patch is applied to make these work:    
 - Allow games which work in the larger RAM mode (Smash Bros, Monster Hunter 4... on Old 3DS)
 - Custom GBA games 
 - Old DS flashcards
+
+Some other features which don't need any configuration are region free (both for out-of-region cias and cartridges, blocking of silent background updates, and allowing online games to work with older 3DS OS versions.
 
 ---
 
