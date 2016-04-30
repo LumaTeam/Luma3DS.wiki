@@ -4,7 +4,7 @@ You haven't configured Luma3DS to work with your boot manager, please refer to [
 
 ## Loading my payload results in a black screen
 
-Your payload is out of date. You can get the latest version for Decrypt9/EmuNAND9/GodMode9 from their respective GitHub release pages, an updated Uncart from [here](https://github.com/AuroraWright/uncart/releases) and an updated CTRBootManager9 from [here](https://gbatemp.net/threads/release-ctrbootmanager9.417159/page-23#post-6271681).
+Your payload is out of date. You can get the latest version for Decrypt9/EmuNAND9/GodMode9 from their respective GitHub release pages, an updated Uncart from [here](https://github.com/AuroraWright/uncart/releases) and an updated CtrBootManager9 from [here](https://gbatemp.net/threads/release-ctrbootmanager9.417159/page-23#post-6271681).
 
 ## I get a black screen on boot with an Old 3DS which has been downgraded from the Gateway menu in the past
 
