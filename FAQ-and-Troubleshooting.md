@@ -22,7 +22,7 @@ Thankfully there's a method for cleaning your CTRNAND (at least the parts requir
 
 ## I have problems with GBA/DS/DSiWare games and I have installed a patched AGB/TWL FIRM cia in the past
 
-There have been some reports of pre-patched AGB/TWL FIRM interfering with Luma3DS' built-in patching.
+There have been some reports of pre-patched AGB/TWL FIRMs interfering with Luma3DS' built-in patching.
 Follow these steps to restore the unpatched Nintendo FIRMs:
 
 1. Get the NAND FIRMs package from [here](http://www56.zippyshare.com/v/TagKBxrI/file.html)
