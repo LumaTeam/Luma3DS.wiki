@@ -42,7 +42,10 @@ If you're not booting a 9.0/9.2 NAND, the FIRM reboot patch is applied to make t
 - Custom GBA games 
 - Old DS flashcards
 
-Some other features which don't need any configuration are region free (both for out-of-region cias and cartridges, blocking of silent background updates, and allowing online games to work with older 3DS OS versions.
+Some other features which don't need any configuration are:
+- Region free (both for out-of-region cias and cartridges)
+- Blocking of silent background updates
+- Allowing online games to work with older 3DS OS versions
 
 ---
 
