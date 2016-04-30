@@ -20,7 +20,7 @@ Thankfully there's a method for cleaning your CTRNAND (at least the parts requir
 7. If you have other NANDs to fix, repeat the process from step 3 to step 6
 7. Luma3DS should now be functioning normally, you can remove the `firmware.bin` from the `luma` folder and configure the **SysNAND is updated** option as needed
 
-## I have problems with GBA/DS/DSiWare games and I have installed a patched AGB/TWL FIRM cia in the past
+## I have issues with GBA/DS/DSiWare games and I have installed a patched AGB/TWL FIRM cia in the past
 
 There have been some reports of pre-patched AGB/TWL FIRMs interfering with Luma3DS' built-in patching.
 Follow these steps to restore the unpatched Nintendo FIRMs:
