@@ -29,7 +29,7 @@ Put any payload you wish to use in `SD:/luma/payloads`, and rename it to `<butto
 - `down_NAME.bin`
 
 For `r_NAME.bin`, `a_NAME.bin` and `select_NAME.bin` you need to press **L+R**, **L+A** and **L+SELECT** on boot respectively.  
-For any other payload you need to only hold its corresponding button.  
+For any other payload you only need to hold its corresponding button.  
 If you're using a non-screen-init version of A9LH, it will be done automatically before launching the payload.  
 
 ---
