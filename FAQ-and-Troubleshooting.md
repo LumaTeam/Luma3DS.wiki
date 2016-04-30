@@ -26,7 +26,7 @@ There have been some reports of pre-patched AGB/TWL FIRM interfering with Luma3D
 Follow these steps to restore the unpatched Nintendo FIRMs:
 
 1. Get the NAND FIRMs package from [here](http://www56.zippyshare.com/v/TagKBxrI/file.html)
-2. From the NAND FIRMs package, copy `O3DS AGB.cia` and `O3DS TWL.cia` (if you have an Old 3DS), or `N3DS AGB.cia` and `N3DS TWL.cia` (if you have a New3 DS) to the SD card
+2. From the NAND FIRMs package, copy `O3DS AGB.cia` and `O3DS TWL.cia` (if you have an Old 3DS), or `N3DS AGB.cia` and `N3DS TWL.cia` (if you have a New 3DS) to the SD card
 3. Open your favorite cia installer (the guide has been tested successfully with **FBI 2.1**). If you don't have one, it's outside the scope of this guide, look on GBATemp to check how to get your first cia installed
 4. Install the .cia files you copied in step 2
 5. Luma3DS should now be functioning normally
