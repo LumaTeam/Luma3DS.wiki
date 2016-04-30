@@ -38,7 +38,7 @@ If you're using a non-screen-init version of A9LH, it will be done automatically
 Luma3DS always patches signature checks. 
 
 If you're not booting a 9.0/9.2 NAND, the FIRM reboot patch is applied to make these work:    
-- Allow games which work in the larger RAM mode (Smash Bros, Monster Hunter 4... on Old 3DS)
+- 3DS games which work in the larger RAM mode (Smash Bros, Monster Hunter 4... on Old 3DS)
 - Custom GBA games 
 - Old DS flashcards
 
