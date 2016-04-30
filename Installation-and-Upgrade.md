@@ -41,7 +41,7 @@ Pick the correct folder for your device, and copy it to the **luma** folder.
 1. _(Optional)_ Rename your `def_<payloadname>.bin` to `start_<payloadname>.bin`. (e.g. start_d9.bin)
 1. Boot.
 
-## Upgrading from Luma3DS 5.3.1
+## Upgrading from v5.3.1
 
 1. _(Optional)_ Rename your `sel_<payloadname>.bin` to `select_<payloadname>.bin`. (e.g. select_uncart.bin)
 1. _(Optional)_ Rename your `def_<payloadname>.bin` to `start_<payloadname>.bin`. (e.g. start_d9.bin)
