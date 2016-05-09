@@ -44,7 +44,7 @@ Luma3DS automatically does the following patches automatically, with no need for
  - Old DS flashcards
 - Region lock removal (region free), to run out-of-region cias and cartridges
 - Silent/background updates blocking
-- Version check patch in the 'friends' module, allowing games to work online on older 3DS OS versions
+- Version patching in the 'friends' module, allowing games to work online on older 3DS OS versions
 
 ---
 
