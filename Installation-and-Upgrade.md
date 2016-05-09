@@ -54,7 +54,7 @@ Pick the correct folder for your device, and copy it to the **luma** folder.
 If you're using a boot manager (BootCtr9, CtrBootManager9, ARM9Select, etc.) to load Luma3DS, you won't be able to play GBA/DSiWare games, or certain games that need more RAM on the device (such as Super Smash Bros).
 
 - You can disable your boot loader **OR**
-- You can use the "pathchanger" program, provided for Windows, Linux and Mac OS. (Written in C)
+- You can use the "pathchanger" program, provided for Windows, Linux and Mac OS.
  - On Windows just drag the Luma3DS .bin on top of the program, and write the path.
  - On other operating systems you need to use the tool from a terminal (type ./pathchanger, followed by a space and drag the .bin on top of the terminal). **OR**
 - You can use `pathchange.py`:
