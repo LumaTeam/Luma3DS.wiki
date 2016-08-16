@@ -24,13 +24,9 @@ If you want to open the configuration menu again, simply hold the **SELECT** but
 
 ---
 
-- **SysNAND is updated (A9LH-only)**: This option does two things.  
- - **On**: 
-    1. Use **FIRM from SysNAND** to boot EmuNAND **with R** (You can't boot 10.x with 9.x NATIVE_FIRM).
-    1. luma/firmware.bin will be used as a replacement for the **SysNAND FIRM**.
- - **Off**: 
-    1. Use **FIRM from EmuNAND** to boot SysNAND **with R** (You can't boot 10.x with 9.x NATIVE_FIRM).
-    1. luma/firmware.bin will be used as a replacement for the **EmuNAND FIRM**.
+- **Use SysNAND FIRM if booting with R (A9LH)**: 
+ - **On**: uses the **FIRM from SysNAND** to boot EmuNAND **with R** (You can't boot 10.x with 9.x NATIVE_FIRM).
+ - **Off**: uses the **FIRM from EmuNAND** to boot SysNAND **with R** (You can't boot 10.x with 9.x NATIVE_FIRM).
 
 ---
 
