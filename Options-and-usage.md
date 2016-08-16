@@ -2,10 +2,11 @@ If you are booting Luma3DS for the first time, you will be greeted with the conf
 If you want to open the configuration menu again, simply hold the **SELECT** button 
 
 ![Config menu](https://vgy.me/bXJBuH.png)
+(this picture needs to be updated)
 
 ## Options:
 
-- **Screen-init brightness**: Only useful if you have a **no-screen-init fork of A9LH** (like my own). Changes the brightness to be used by Luma3DS's screen-init. It has no effect if your A9LH already has screen-init like dark-samus' fork.
+- **Screen brightness**: Change the screen brightness for Luma3DS and payloads. The brightness is updated "in real time".
 
 ---
 
@@ -14,10 +15,6 @@ If you want to open the configuration menu again, simply hold the **SELECT** but
  - **Clock** enables New 3DS clock speed for all games
  - **L2** adds extra cache to the CPU _(Don't use this if your device crashes)_
  - **Clock+L2** enables the N3DS clock speed and adds extra cache to the CPU. _(Pick **Clock** if your device crashes)_
-
----
-
-- **Force A9LH detection**: If, for some reason, you want to use the non-A9LH version of the CFW (the .dat + .3dsx) **after booting** a **9.0 Emu/SysNAND** on **arm9loaderhax**, you can force the same behavior you would get by booting with the **arm9loaderhax.bin** with this setting. Otherwise, this has no effect.
 
 ---
 
@@ -72,4 +69,4 @@ If you want to open the configuration menu again, simply hold the **SELECT** but
 
 ---
 
-- **Enable splash screen with no screen-init**: Allows a **splash screen** (refer to the [Other features and notes](https://github.com/AuroraWright/Luma3DS/wiki/Other-features-and-notes) page) to be displayed if you have a fork of A9LH with no screen init. Leaving it off makes the boot completely silent and look like it's stock (unhacked).
+- **Display splash screen before payloads**: Displays the **splash screen** (refer to the [Other features and notes](https://github.com/AuroraWright/Luma3DS/wiki/Other-features-and-notes) page) unconditionally before launching payloads. This is intended for splash screens that display button hints.
