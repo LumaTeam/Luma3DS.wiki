@@ -1,4 +1,4 @@
-Welcome to the Luma3DS wiki. I'll try to explain the features of the program in as much detail as needed, in an easy way. You can get started by reading the pages linked in the sidebar on the right.
+Welcome to the Luma3DS wiki. We'll try to explain the features of the program in as much detail as needed, in an easy way. You can get started by reading the pages linked in the sidebar on the right.
 
 ***
 
