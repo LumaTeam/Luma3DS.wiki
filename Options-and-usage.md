@@ -64,4 +64,12 @@ If you want to open the configuration menu again, simply hold the **SELECT** but
 
 ---
 
+- **Enable experimental TwlBg patches**: This is needed for NitroHax and other DS-mode homebrews to function correctly.
+
+---
+
 - **Display splash screen before payloads**: Displays the **splash screen** (refer to the [Other features and notes](https://github.com/AuroraWright/Luma3DS/wiki/Other-features-and-notes) page) unconditionally before launching payloads. This is intended for splash screens that display button hints.
+
+---
+
+- **Use a PIN**: This enables you to set a 4-button combinaison (using A, B, X and Y) that will be asked each time you'll boot your 3DS. Unset this to delete the existing PIN.
