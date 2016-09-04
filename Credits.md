@@ -9,6 +9,7 @@ We would like to thank, in no particular order:
 - @yifanlu who wrote the 3ds_injector loader replacement, which is bundled in the CFW and allows for ARM11 userland patching.
 - Gelex from #cakey who helped debugging a very nasty bug in the early stages of 5.0 development.
 - @Steveice10 who provided the UNITINFO patch.
+- @habbbe who gave the idea for the new payload naming.
 - @reworks who implemented the original PIN code.
 - @subv who provided the modules patch and the SVC access patch.
 - squee666/izy who made the new icon for the project.
