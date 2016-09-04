@@ -38,7 +38,7 @@ If you're using a non-screen-init version of A9LH, it will be done automatically
 
 Luma3DS does the following patches automatically, with no need for user configuration:
 - Signature checks removal, which allows unsigned content to run
-- FIRM reboots replacement (if you're not booting a 9.0/9.2 NAND), which allows these to work:    
+- FIRM reboots replacement, which allows these to work:    
  - 3DS games which work in the larger RAM mode (Smash Bros, Monster Hunter 4... on Old 3DS)
  - Custom GBA games 
  - Old DS flashcards
