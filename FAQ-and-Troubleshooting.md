@@ -18,7 +18,7 @@ Thankfully there's a method for cleaning your CTRNAND (at least the parts requir
 5. Open your favorite cia installer (the guide has been tested successfully with **FBI 2.1**). If you don't have one, it's outside the scope of this guide, look on GBATemp to check how to get your first cia installed
 6. Install the .cia files you copied in step 3
 7. If you have other NANDs to fix, repeat the process from step 3 to step 6
-8. Luma3DS should now be functioning normally, you can remove the `firmware.bin` from the `luma` folder and configure the **SysNAND is updated** option as needed
+8. Luma3DS should now be functioning normally, you can remove the `firmware.bin` from the `luma` folder and delete the .cia files
 
 ## I have issues with GBA/DS/DSiWare games and I have installed a patched AGB/TWL FIRM cia in the past
 
@@ -29,7 +29,7 @@ Follow these steps to restore the unpatched Nintendo FIRMs:
 2. From the package, copy `O3DS AGB.cia` and `O3DS TWL.cia` (if you have an Old 3DS), or `N3DS AGB.cia` and `N3DS TWL.cia` (if you have a New 3DS) to the SD card
 3. Open your favorite cia installer (the guide has been tested successfully with **FBI 2.1**). If you don't have one, it's outside the scope of this guide, look on GBATemp to check how to get your first cia installed
 4. Install the .cia files you copied in step 2
-5. Luma3DS should now be functioning normally
+5. Luma3DS should now be functioning normally, you can delete the .cia files
 
 ## I have a different issue
 
