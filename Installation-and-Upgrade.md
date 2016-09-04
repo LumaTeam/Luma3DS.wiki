@@ -6,6 +6,8 @@ Copy the files/folders to the root of your SD, depending on your situation:
 - Red for A9LH
 - Blue for Menuhax/Browserhax/Any other *hax.
 
+If you are using Menuhax and want to boot Luma3DS directly without a boot manager, copy the `boot.3dsx` from the `menuhax` folder to the root of your SD, overwriting the existing one.
+
 Starting from 6.0, the `luma` folder will be created automatically.
 
 Starting from 5.0, you don't need `firmware.bin` anymore; starting from 6.0, since NTR CFW was updated to support 11.0, `firmware.bin` support has been limited to booting 3.x-4.x NANDs.
