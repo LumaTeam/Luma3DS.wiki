@@ -3,8 +3,8 @@
 ![ZIP Contents](http://i.imgur.com/yL51Rq3.png)
 
 Copy the files/folders to the root of your SD, depending on your situation:
-- Blue for A9LH
-- Pink for Menuhax/Browserhax/Any other *hax.
+- Red for A9LH
+- Blue for Menuhax/Browserhax/Any other *hax.
 
 Starting from 6.0, the `luma` folder will be created automatically.
 
