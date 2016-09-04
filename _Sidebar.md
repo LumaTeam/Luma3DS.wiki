@@ -2,6 +2,6 @@
 [Installation and Upgrade](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-Upgrade)  
 [Options and Usage](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage)  
 [Other Features and Notes](https://github.com/AuroraWright/Luma3DS/wiki/Other-features-and-notes)  
-[Exclusive dev-branch options and features](https://github.com/AuroraWright/Luma3DS/wiki/Exclusive-dev-branch-options-and-features)  
+[Dev-branch-only options and features](https://github.com/AuroraWright/Luma3DS/wiki/Dev-branch-only-options-and-features)  
 [FAQ and Troubleshooting](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting)  
 [Credits](https://github.com/AuroraWright/Luma3DS/wiki/Credits)  
