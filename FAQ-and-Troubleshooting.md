@@ -11,13 +11,13 @@ Your payload is out of date. You can get the latest version for Decrypt9/EmuNAND
 If your Old 3DS/Old 3DS XL has been downgraded to 4.5 from the Gateway menu in the past, your CTRNAND has leftovers from one or more previous FIRMs, and this causes issues with the CTRNAND code. This is not an issue with Luma itself, but rather with the GW downgrade process which doesn't do any cleanup and leaves CTRNAND in a messy state.
 Thankfully there's a method for cleaning your CTRNAND (at least the parts required by Luma3DS to operate normally):
 
-1. Get the NTR FIRMs package from [here](http://www70.zippyshare.com/v/Fbj6n1vB/file.html) and the NAND FIRMs package from [here](http://www56.zippyshare.com/v/TagKBxrI/file.html)
-2. Copy the O3DS `firmware.bin` file from the NTR FIRMs package to the `luma` folder
-3. From the NAND FIRMs package, copy `O3DS NATIVE90.cia` (if your NAND is 9.0/9.2) or `O3DS NATIVE104.cia` (if your NAND is updated to the latest version), plus `O3DS AGB.cia` and `O3DS TWL.cia` to the SD card
+1. Get the FIRM .bins package from [here](http://www70.zippyshare.com/v/Fbj6n1vB/file.html) and the NAND FIRMs package from [here](http://www64.zippyshare.com/v/deaIdQMn/file.html)
+2. Copy the O3DS `firmware.bin` file from the FIRM .bins package to the `luma` folder
+3. From the NAND FIRMs package, copy `O3DS NATIVE.cia`, `O3DS AGB.cia` and `O3DS TWL.cia` to the SD card
 4. Boot the NAND you need to fix
 5. Open your favorite cia installer (the guide has been tested successfully with **FBI 2.1**). If you don't have one it's outside the scope of this guide, check how to get your first cia installed on [Plailect's guide](https://github.com/Plailect/Guide/wiki/Part-3-(arm9loaderhax)#section-v---injecting-fbi)
 6. Install the .cia files you copied in step 3
-7. If you have other NANDs to fix, repeat the process from step 3 to step 6
+7. If you have other NANDs to fix, repeat the process from step 4 to step 6
 8. Luma3DS should now be functioning normally, you can remove the `firmware.bin` from the `luma` folder and delete the .cia files you used
 
 ## I have issues with GBA/DS/DSiWare games and I have installed a patched AGB/TWL FIRM cia in the past
@@ -25,7 +25,7 @@ Thankfully there's a method for cleaning your CTRNAND (at least the parts requir
 There have been some reports of pre-patched AGB/TWL FIRMs interfering with Luma3DS' built-in patching.
 Follow these steps to restore the unpatched Nintendo FIRMs:
 
-1. Get the NAND FIRMs package from [here](http://www56.zippyshare.com/v/TagKBxrI/file.html)
+1. Get the NAND FIRMs package from [here](http://www64.zippyshare.com/v/deaIdQMn/file.html)
 2. From the package, copy `O3DS AGB.cia` and `O3DS TWL.cia` (if you have an Old 3DS), or `N3DS AGB.cia` and `N3DS TWL.cia` (if you have a New 3DS) to the SD card
 3. Open your favorite cia installer (the guide has been tested successfully with **FBI 2.1**). If you don't have one it's outside the scope of this guide, check how to get your first cia installed on [Plailect's guide](https://github.com/Plailect/Guide/wiki/Part-3-(arm9loaderhax)#section-v---injecting-fbi)
 4. Install the .cia files you copied in step 2
