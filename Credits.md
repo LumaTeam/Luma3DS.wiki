@@ -1,12 +1,13 @@
-- @Reisyukaku wrote ReiNand, on which this was originally based on.
-- @TiniVi suggested me how to find a way to detect an A9LH environment, and figured out screen deinit.
-- @delebile provided me with the FIRM writes blocking patch.
-- A skilled reverser gave me the new reboot patch (which was then also heavily revised/cleaned up by @mid-kid of CakesFW).
-- @dark-samus, @b1l1s, @Normmatt, @delebile and other contributors figured out screen init.
-- @mid-kid of CakesFW wrote the string/character printing code.
-- @Steveice10, @TuxSH, and others found the AGB and TWL FIRM patches.
-- @yifanlu wrote the 3ds_injector loader replacement, which is bundled in the CFW and allows for ARM11 userland patching.
-- Gelex from #cakey who helped me debugging a very nasty bug in the early stages of 5.0 development.
-- @TuxSH for all his work and @Steveice10 for the UNITINFO patch.
-- squee666/izy made the new icon for the project.
+Luma3DS is being developed by @AuroraWright and @TuxSH.
+We would like to thank:
+- @Reisyukaku who wrote ReiNand, on which this was originally based on.
+- @TiniVi who suggested how to find a way to detect an A9LH environment, and figured out screen deinit.
+- @delebile who provided the FIRM writes blocking patch and the new reboot patch (which was then also heavily revised/cleaned up by @mid-kid of CakesFW).
+- @dark-samus, @b1l1s, @Normmatt, @delebile and other contributors who figured out screen init.
+- @mid-kid of CakesFW who wrote the string/character printing code.
+- @Steveice10 and others who found the AGB and TWL FIRM patches.
+- @yifanlu who wrote the 3ds_injector loader replacement, which is bundled in the CFW and allows for ARM11 userland patching.
+- Gelex from #cakey who helped debugging a very nasty bug in the early stages of 5.0 development.
+- @Steveice10 for the UNITINFO patch.
+- squee666/izy who made the new icon for the project.
 - Everyone who supports the project and helps fixing bugs!
