@@ -3,8 +3,8 @@
 ![ZIP Contents](https://raw.githubusercontent.com/wiki/AuroraWright/Luma3DS/images/zip_contents.png)
 
 Copy the files/folders to the root of your SD, depending on your situation:
-- Green and Blue for A9LH
-- Green and Pink for Menuhax/Browserhax/Any other *hax.
+- Blue for A9LH
+- Pink for Menuhax/Browserhax/Any other *hax.
 
 Starting from 6.0, the "luma" folder will be created automatically.
 
