@@ -33,5 +33,4 @@ Follow these steps to restore the unpatched Nintendo FIRMs:
 
 ## I have a different issue
 
-- If coming from a previous version of Luma3DS and you have an issue, try to delete the `config.bin` in `luma` and try again.
-- Otherwise, or if the problem persists, make sure you've read this wiki and then report it in the [GBATemp thread](http://gbatemp.net/threads/luma3ds-noob-proof-3ds-custom-firmware.411110).
+- Make sure you've read this wiki and then report it in the [GBATemp thread](http://gbatemp.net/threads/luma3ds-noob-proof-3ds-custom-firmware.411110).
