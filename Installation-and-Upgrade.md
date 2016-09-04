@@ -1,6 +1,6 @@
 ## Installing
 
-![ZIP Contents](https://raw.githubusercontent.com/wiki/AuroraWright/Luma3DS/images/zip_contents.png)
+![ZIP Contents](http://i.imgur.com/yL51Rq3.png)
 
 Copy the files/folders to the root of your SD, depending on your situation:
 - Blue for A9LH
