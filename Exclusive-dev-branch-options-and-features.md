@@ -11,7 +11,7 @@ The `developer` branch of Luma3DS has its own unique options and features which 
 
 ---
 
-- **Patch SVC/service/archive/ARM9 access**: disables SVC, service, archive and exHeader ARM9 access checks (the service patch doesn't work on New 3DS FIRMs between 9.3 and 10.4)
+- **Patch SVC/service/archive/ARM9 access**: disables SVC, service, archive and exHeader ARM9 access checks (the service and archive patches don't work on New 3DS FIRMs between 9.3 and 10.4)
 
 ## Exception handlers
 
