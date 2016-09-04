@@ -10,7 +10,7 @@ If the configuration file is incompatible with the current version, it will be a
 
 ---
 
-- **PIN lock**: This enables you to set a button combination (using A, B, X and Y and the directional pad) that will be asked each time you'll boot your 3DS or Luma3DS. Set this to "Off" to delete the existing PIN. You can choose the amount of digits between 4, 6 and 8. You will be asked to change the PIN (can be skipped by pressing **START**) when quitting the configuration menu.
+- **PIN lock**: This enables you to set a button combination (using A, B, X and Y and the directional pad) that will be asked each time you'll boot your 3DS or Luma3DS. Set this to "Off" to delete the existing PIN. You can choose the amount of digits between 4, 6 and 8. You will be allowed to change the PIN (can be skipped by pressing **START**) when quitting the configuration menu.
 
 ---
 
