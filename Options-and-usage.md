@@ -10,6 +10,10 @@ If the configuration file is incompatible with the current version, it will be a
 
 ---
 
+- **PIN lock**: This enables you to set a button combination (using A, B, X and Y and the directional pad) that will be asked each time you'll boot your 3DS or Luma3DS. Set this to "Off" to delete the existing PIN. You can choose the amount of digits between 4, 6 and 8. You will be asked to change the PIN (can be skipped by pressing **START**) when quitting the configuration menu.
+
+---
+
 - **New 3DS CPU**: Only useful for **New 3DS** consoles. This allows you to configure the processor the same way NTR CFW does:
  - **Off** disables the patch,
  - **Clock** enables New 3DS clock speed for all games
@@ -65,12 +69,4 @@ If the configuration file is incompatible with the current version, it will be a
 
 ---
 
-- **Enable experimental TwlBg patches**: This is needed for NitroHax and other DS-mode homebrews to function correctly.
-
----
-
 - **Display splash screen before payloads**: Displays the **splash screen** (refer to the [Other features and notes](https://github.com/AuroraWright/Luma3DS/wiki/Other-features-and-notes) page) unconditionally before launching payloads. This is intended for splash screens that display button hints.
-
----
-
-- **Use a PIN**: This enables you to set a 4-button combinaison (using A, B, X and Y) that will be asked each time you'll boot your 3DS. Unset this to delete the existing PIN.
