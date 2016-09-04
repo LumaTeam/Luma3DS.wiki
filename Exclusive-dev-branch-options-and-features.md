@@ -4,12 +4,14 @@ The `developer` branch of Luma3DS has its own unique options and features which 
 
 ## Options:
 
-- **Developer options**:
+- **Developer features**:
  - **ErrDisp**: patches ErrDisp to display debugging information on the top screen
  - **UNITINFO**: patches the value of CFG_UNITINFO sent to the arm11 on boot to make applications believe that they are running on a developer unit. This makes ErrDisp diplay debugging information too, but prevents using the eShop, amiibo, etc.
- - **None**: doesn't apply either patch; also disables the exception handlers (see below)
+ - **None**: doesn't apply either patch; also disables the FIRM exception handlers (see below)
 
-- **Disable access checks**: disables SVC, service, and exheader arm9 access checks
+---
+
+- **Patch SVC/service/archive/ARM9 access**: disables SVC, service, archive and exHeader ARM9 access checks
 
 ## Exception handlers
 
