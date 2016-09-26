@@ -2,15 +2,15 @@
 
 ![ZIP Contents](https://raw.githubusercontent.com/wiki/AuroraWright/Luma3DS/images/zip_contents.png)
 
-Copy the files/folders to the root of your SD, depending on your situation:
-- Red for A9LH
-- Blue for Menuhax/Browserhax/Any other *hax.
-
-If you are using Menuhax and want to boot Luma3DS directly without a boot manager, copy the `boot.3dsx` from the `menuhax` folder to the root of your SD, overwriting the existing one.
+- Always copy `arm9loaderhax.bin` to the root of your SD. You **don't need** to do anything else if you're using ARM9LoaderHax.
+- If you're using menuhax/browserhax/any other *hax that displays the **Homebrew Launcher**, also copy the contents of the `hax` folder to the root of the SD.
+- If you are using menuhax and want to boot Luma3DS directly without a boot manager/the Homebrew Launcher, also copy the `boot.3dsx` from the `menuhax` folder to the root of the SD, overwriting the existing one.
+- If you're using browserhax without the **Homebrew Launcher**, or the **mset** (System Settings) hack, also copy the `Luma3DS.dat` from the `mset-spider` folder to the root of the SD.
+- If you're using the **mset** (System Settings) hack, also copy the `Luma3DS.nds` from the `mset` folder to the SD of your DS flashcart, and run it to install the ROP.
 
 Starting from 6.0, the `luma` folder will be created automatically.
 
-Starting from 5.0, you don't need `firmware.bin` anymore; starting from 6.0, since NTR CFW was updated to support 11.0, `firmware.bin` support has been limited to booting 3.x-4.x NANDs.
+Starting from 5.0, you don't need `firmware.bin` anymore.
 
 To boot 3.x-4.x NANDs, you need `firmware.bin` from [this archive](http://www42.zippyshare.com/v/aqbG6Hlj/file.html).  
 Pick the one in the correct folder for your device, and copy it to the `luma` folder.
