@@ -7,7 +7,7 @@ If the configuration file is incompatible with the current version, it will be a
 ## Options:
 
 - **Default EmuNAND**: Makes the selected EmuNAND the default. 
- - You can override this setting on boot by holding down a button on the **directional pad**, **Up**, **Right**, **Down**, **Left** for EmuNANDs 1, 2, 3 and 4 respectively. If `Autoboot SysNAND` is deactivated and you have a matching directional pad payload to use with the chainloader (refer to the [Other features and notes](https://github.com/AuroraWright/Luma3DS/wiki/Other-features-and-notes) page), also hold **A** to override the EmuNAND.
+You can override this setting on boot by holding down a button on the **directional pad**, **Up**, **Right**, **Down**, **Left** for EmuNANDs 1, 2, 3 and 4 respectively. If `Autoboot SysNAND` is deactivated and you have a matching directional pad payload to use with the chainloader (refer to the [Other features and notes](https://github.com/AuroraWright/Luma3DS/wiki/Other-features-and-notes) page), also hold **A** to override the EmuNAND.
 
 ---
 
