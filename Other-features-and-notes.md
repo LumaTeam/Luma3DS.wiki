@@ -23,6 +23,7 @@ Put any payload you wish to use in `SD:/luma/payloads`, and rename it to `<butto
 - `start_NAME.bin`
 - `r_NAME.bin`
 - `a_NAME.bin`
+- `b_NAME.bin`
 - `right_NAME.bin`
 - `left_NAME.bin`
 - `up_NAME.bin`
