@@ -3,7 +3,7 @@
 ![ZIP Contents](https://raw.githubusercontent.com/wiki/AuroraWright/Luma3DS/images/zip_contents.png)
 
 - Always copy `arm9loaderhax.bin` to the root of the SD. You **don't need** to do anything else if you're using ARM9LoaderHax.
-- If you're using menuhax/browserhax/any other *hax that displays the **Homebrew Launcher**, also copy the contents of the `hax` folder to the root of the SD.
+- If you're using menuhax/browserhax/any other \*hax that displays the **Homebrew Launcher**, also copy the contents of the `hax` folder to the root of the SD.
 - If you are using menuhax and want to boot Luma3DS directly without a boot manager/the Homebrew Launcher, also copy the `boot.3dsx` from the `menuhax` folder to the root of the SD, overwriting the existing one.
 - If you're using browserhax without the **Homebrew Launcher**, or the **mset** (System Settings) hack, also copy the `Luma3DS.dat` from the `mset-spider` folder to the root of the SD.
 - If you're using the **mset** (System Settings) hack, also copy the `Luma3DS.nds` from the `mset` folder to the SD of your DS flashcart, and run it to install the ROP.
