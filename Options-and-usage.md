@@ -28,7 +28,7 @@ A message can be displayed on the bottom screen when the PIN is being asked by p
 
 ---
 
-- **New 3DS CPU**: Only useful for **New 3DS** consoles.  
+- **New 3DS CPU**: Exclusive to **New 3DS** consoles.  
 This allows you to configure the processor the same way NTR CFW does:
  - **Off** disables the patch,
  - **Clock** enables New 3DS clock speed for all games
