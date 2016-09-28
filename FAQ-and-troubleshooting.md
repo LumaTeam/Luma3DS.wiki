@@ -11,7 +11,7 @@ Your payload is out of date. You can get the latest version for Decrypt9/EmuNAND
 There have been some reports of pre-patched AGB/TWL FIRMs interfering with Luma3DS' built-in patching.
 Follow these steps to restore the unpatched Nintendo FIRMs:
 
-1. Get the NAND FIRMs package from [here](http://www64.zippyshare.com/v/deaIdQMn/file.html)
+1. Get the NAND FIRMs package from [here](https://transfer.sh/8qB3G/nandfirms.7z)
 2. From the package, copy `O3DS AGB.cia` and `O3DS TWL.cia` (if you have an Old 3DS), or `N3DS AGB.cia` and `N3DS TWL.cia` (if you have a New 3DS) to the SD card
 3. Open your favorite cia installer (the guide has been tested successfully with **FBI 2.1**). If you don't have one it's outside the scope of this guide, check how to get your first cia installed on [Plailect's guide](https://github.com/Plailect/Guide/wiki/Part-3-(arm9loaderhax)#section-v---injecting-fbi)
 4. Install the .cia files you copied in step 2
