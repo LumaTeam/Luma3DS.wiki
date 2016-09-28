@@ -2,5 +2,5 @@
 [Installation and upgrade](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-upgrade)  
 [Options and usage](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage)  
 [Other features and notes](https://github.com/AuroraWright/Luma3DS/wiki/Other-features-and-notes)  
-[FAQ and troubleshooting](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting)  
+[FAQ and troubleshooting](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-troubleshooting)  
 [Credits](https://github.com/AuroraWright/Luma3DS/wiki/Credits)  
