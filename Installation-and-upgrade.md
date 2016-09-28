@@ -13,7 +13,7 @@ Starting from 6.0, the `luma` folder will be created automatically.
 Starting from 5.0, you don't need `firmware.bin` anymore.
 
 To boot 3.x-4.x NANDs, you need to load FIRM from the SD card.  
-Download [this file](http://nus.cdn.c.shop.nintendowifi.net/ccs/download/0004013800000002/00000056) and rename it to `firmware.bin`, then [this other file] and rename it to `cetk`, then copy both of them to the `luma` folder.
+Download [this file](http://nus.cdn.c.shop.nintendowifi.net/ccs/download/0004013800000002/00000056) and rename it to `firmware.bin`, then [this other file](http://nus.cdn.c.shop.nintendowifi.net/ccs/download/0004013800000002/cetk) and rename it to `cetk`, then copy both of them to the `luma` folder.
 
 ---
 
