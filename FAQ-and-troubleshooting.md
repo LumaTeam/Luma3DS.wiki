@@ -18,7 +18,7 @@ Luma3DS's automatic patching reports when a patch fails, to make it easier to ma
 6. Plug the SD in the 3DS and use **SELECT** to go to the Luma configuration menu, then check the **Enable loading external FIRMs and modules** option. Luma3DS should now be booting again.
 7. Open your favorite cia installer (the guide has been tested successfully with **FBI**). If you don't have one it's outside the scope of this guide, check how to get your first cia installed on [Plailect's guide](https://plailect.github.io/Guide/installing-arm9loaderhax) (refer to the "Injecting FBI" section).
 8. Install the .cia files you copied in step 4.
-9. Luma3DS should now be functioning normally, you can delete the .cia files you used and the `luma/sysmodules` folder, and revert the **Developer options** and **Enable loading external FIRMs and modules** settings.
+9. Luma3DS should now be functioning normally, you can delete the .cia files you used and the `luma/sysmodules` folder, and revert the **Developer options** and **Enable loading external FIRMs and modules** options.
 
 ## I get an auto-shutdown with GBA/DS/DSiWare games
 
