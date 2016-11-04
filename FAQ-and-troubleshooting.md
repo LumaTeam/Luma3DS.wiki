@@ -1,4 +1,4 @@
-## GBA/DS games/DSiWare/Smash Bros/Monster Hunter 4 fail to start with a black screen
+## GBA/DS games/DSiWare/Smash Bros/Monster Hunter fail to start with a black screen
 
 You haven't configured Luma3DS to work with your boot manager, please refer to [this](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-upgrade#optional-making-luma3ds-work-with-an-external-boot-manager) for instructions.
 
