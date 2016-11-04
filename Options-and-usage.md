@@ -51,7 +51,7 @@ This makes ErrDisp display debugging information and allows you to run certain s
 
 ---
 
-- **Use SysNAND FIRM if booting with R (A9LH)**: 
+- **Use SysNAND FIRM if booting with R**: 
  - **On**: uses the **FIRM from SysNAND** to boot EmuNAND **with R** (you usually can't boot a newer NAND with an older NATIVE_FIRM).
  - **Off**: uses the **FIRM from the default EmuNAND** to boot SysNAND **with R** (you usually can't boot a newer NAND with an older NATIVE_FIRM).  
 You can override the EmuNAND to take the FIRM from on boot by holding down a button on the **directional pad**, **Up**, **Right**, **Down**, **Left** for EmuNANDs 1, 2, 3 and 4 respectively.
