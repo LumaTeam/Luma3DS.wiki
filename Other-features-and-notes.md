@@ -44,7 +44,6 @@ Luma3DS does the following patches automatically, with no need for user configur
  - Custom GBA games 
  - Old DS flashcards
 - Region lock removal (region free), to run out-of-region cias and cartridges
-- Silent/background updates blocking
 - Version patching in the 'friends' module, allowing games to work online on older 3DS OS versions
 
 ---
