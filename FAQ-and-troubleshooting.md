@@ -25,7 +25,3 @@ Luma3DS's automatic patching reports when a patch fails, to make it easier to ma
 3. Plug the SD in your 3DS and open your favorite cia installer (the guide has been tested successfully with **FBI**). If you don't have one it's outside the scope of this guide, check how to get your first cia installed on [Plailect's guide](https://plailect.github.io/Guide/installing-arm9loaderhax) (refer to the "Injecting FBI" section).
 4. Install the .cia files you copied in step 2.
 5. Luma3DS should now be functioning normally, you can delete the .cia files you used.
-
-## I have a different issue
-
-Make sure you've read this wiki and then report it in the [GBATemp thread](http://gbatemp.net/threads/luma3ds-noob-proof-3ds-custom-firmware.411110).
