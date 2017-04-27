@@ -1,5 +1,5 @@
 ## Splash Screen
-Luma3DS can show: 
+Luma3DS can show:
 - An image for the top screen (`SD:/luma/splash.bin`)
 - An image for the bottom screen (`SD:/luma/splashbottom.bin`)
 
@@ -16,11 +16,10 @@ How to use:
 
 Put any payload you wish to use in `SD:/luma/payloads`, and rename it to `<button>_<name>.bin` (where \<name\> can be whatever you want)
 
-`<button>_<name>.bin` can be as follows: 
+`<button>_<name>.bin` can be as follows:
 - `x_NAME.bin`
 - `y_NAME.bin`
 - `select_NAME.bin`
-- `start_NAME.bin`
 - `r_NAME.bin`
 - `a_NAME.bin`
 - `b_NAME.bin`
@@ -28,6 +27,8 @@ Put any payload you wish to use in `SD:/luma/payloads`, and rename it to `<butto
 - `left_NAME.bin`
 - `up_NAME.bin`
 - `down_NAME.bin`
+
+You can also put any payload of any name in the folder and hold **START** to see a list of payloads.
 
 For `r_NAME.bin`, `a_NAME.bin` and `select_NAME.bin` you need to press **L+R**, **L+A** and **L+SELECT** on boot respectively.  
 For any other payload you only need to hold its corresponding button.  
@@ -41,7 +42,7 @@ Luma3DS does the following patches automatically, with no need for user configur
 - Signature checks removal, which allows unsigned content to run
 - FIRM reboots replacement, which allows these to work:    
  - 3DS games which work in the larger RAM mode (Smash Bros, Monster Hunter 4... on Old 3DS)
- - Custom GBA games 
+ - Custom GBA games
  - Old DS flashcards
 - Region lock removal (region free), to run out-of-region cias and cartridges
 - Version patching in the 'friends' module, allowing games to work online on older 3DS OS versions
