@@ -6,7 +6,7 @@ You haven't configured Luma3DS to work with your boot manager, please refer to [
 
 Luma3DS's automatic patching reports when a patch fails, to make it easier to maintain the patches in the future and to prevent unintended consequences. This means that if you installed a pre-patched system title which contains the same patches applied by Luma, this will trigger an error (which manifests as a black screen on boot). You can fix this by reinstalling the clean versions from Nintendo. 
 
-1. Use **SELECT** to get into the Luma configuration menu, and toggle the **Developer options** to `ErrDisp`.
+1. Use **SELECT** to get into the Luma configuration menu, and turn on the **Enable exception handlers** option.
 2. Attempt to boot. If you see a "svcBreak" in the "loader" process, go ahead with the steps. Otherwise, you have a different issue.
 3. Get the clean system titles package from [here](http://www35.zippyshare.com/v/BLDYqY1v/file.html).
 4. From the package, copy `NS.cia` and the appropriate `Home Menu` cia for your region to the SD card.
