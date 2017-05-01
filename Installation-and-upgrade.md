@@ -15,7 +15,7 @@ Download [this file](http://nus.cdn.c.shop.nintendowifi.net/ccs/download/0004013
 
 ## (Optional) Making Luma3DS work with an external boot manager
 
-If you're using a boot manager (BootCtr9, CtrBootManager9, ARM9Select, etc.) to load Luma3DS, you won't be able to play GBA/DSiWare games, or certain games that need more RAM on the device (such as Super Smash Bros).
+If you're using a boot manager (BootCtr9, CtrBootManager9, ARM9Select, etc.) to load Luma3DS, you won't be able to play GBA/DSiWare games, or (on Old 3DS/2DS) certain games that need more RAM on the device (such as Super Smash Bros).
 
 - You can disable your boot loader **OR**
 - Change Luma3DS's path (refer to the [Options and usage](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage) page).
