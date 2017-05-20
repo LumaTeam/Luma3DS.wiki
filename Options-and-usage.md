@@ -57,11 +57,6 @@ If using NUS-encrypted FIRMs, a matching **cetk** file for each encrypted FIRM i
 
 ---
 
-- **Use custom path**: If the option is **on**, you can change the default location of the Luma3DS payload (which is `arm9loaderhax.bin` on the root of the SD/CTRNAND) by typing it in a `path.txt` file in `luma`, it must **start with a `/`** and not exceed **55 characters**.  
-This path will be attempted on both SD and CTRNAND, and is also picked up if not booting via A9LH.
-
----
-
 - **Enable game patcher**: Enables the following features:
   - The region/language emulation feature allows some games which need a specific language to be set to work, and **DLCs for foreign games** to load. To use it:
     - Create a folder named **`titles`** inside `luma`.
