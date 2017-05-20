@@ -11,12 +11,12 @@ You can convert your own splash screen images [here](http://xem.github.io/3DShom
 
 ## Payload Chainloading
 
-Allows you to run other ARM9 programs on boot.  
+Allows you to run other b9s programs on boot.  
 How to use:
 
 Put any payload you wish to use in `SD:/luma/payloads`, and rename it to `<button>_<name>.firm` (where \<name\> can be whatever you want)
 
-`<button>_<name>.bin` can be as follows:
+`<button>_<name>.firm` can be as follows:
 - `x_NAME.firm`
 - `y_NAME.firm`
 - `select_NAME.firm`
