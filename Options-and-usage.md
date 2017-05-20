@@ -2,7 +2,7 @@ If you are booting Luma3DS for the first time, you will be greeted with the conf
 If you want to open the configuration menu again, simply hold the **SELECT** button.
 If the configuration file is incompatible with the current version, it will be automatically discarded.
 
-![Config menu](http://i.imgur.com/r4NE4I6.png)
+![Config menu](http://i.imgur.com/jyMrgI1.png)
 
 ## Options:
 
