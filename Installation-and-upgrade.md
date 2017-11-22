@@ -1,6 +1,6 @@
 ## Installation
 
-1. **As of Luma3DS v8.0, [boot9strap v1.2](https://github.com/SciresM/boot9strap/releases/latest) is required for usage and all previous entrypoints are no longer supported.**
+1. **As of Luma3DS v8.0, [boot9strap v1.2 or higher](https://github.com/SciresM/boot9strap/releases/latest) is required for usage and all previous entrypoints are no longer supported.**
 Refer to [this](https://3ds.guide/https://3ds.guide/a9lh-to-b9s) for information on how to update from arm9loaderhax, or 
 start from [here](http://3ds.guide) if you do not yet have arm9loaderhax or boot9strap.
 1. Download the latest version of Luma3DS from [here](https://github.com/AuroraWright/Luma3DS/releases/latest). The file you want to download is `Luma3DSvX.X(.X).7z`, **not** `Source code (zip)` or `Source code (tar.gz)`!
