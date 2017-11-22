@@ -1,4 +1,4 @@
-**This page details features in Luma3DS that are either always in effect (cannot be toggled off) or are toggled on by default. For documentation on optional/toggleable features, see the [Optional features](https://github.com/AuroraWright/Luma3DS/wiki/Optional-features) page. For documentation on Rosalina, see [Rosalina](https://github.com/AuroraWright/Luma3DS/wiki/Rosalina).** 
+**This page details features in Luma3DS that are either always in effect (cannot be toggled off) or are toggled on by default. For documentation on optional/toggleable features, see the [Optional features](https://github.com/AuroraWright/Luma3DS/wiki/Optional-features) page. For documentation on Luma3DS' custom sysmodule, see [Rosalina](https://github.com/AuroraWright/Luma3DS/wiki/Rosalina).** 
 
 ## Data protection  
 * **FIRM partition write protection:** Luma prevents the system from writing to the FIRM partitions. This allows you to perform a System Update safely without boot9strap being removed.
