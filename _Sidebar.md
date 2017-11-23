@@ -1,6 +1,6 @@
 ![Logo](https://raw.githubusercontent.com/wiki/AuroraWright/Luma3DS/images/logo.png)  
-[Installation and upgrade](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-upgrade)
-[Other features and notes](https://github.com/AuroraWright/Luma3DS/wiki/Standard-features)    
+[Installation and upgrade](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-upgrade)  
+[Standard features](https://github.com/AuroraWright/Luma3DS/wiki/Standard-features)    
 [Optional features](https://github.com/AuroraWright/Luma3DS/wiki/Optional-features)  
 [FAQ and troubleshooting](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-troubleshooting)  
 [Credits](https://github.com/AuroraWright/Luma3DS/wiki/Credits)  
