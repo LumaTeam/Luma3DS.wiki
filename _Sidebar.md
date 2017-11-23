@@ -2,5 +2,6 @@
 [Installation and upgrade](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-upgrade)  
 [Standard features](https://github.com/AuroraWright/Luma3DS/wiki/Standard-features)    
 [Optional features](https://github.com/AuroraWright/Luma3DS/wiki/Optional-features)  
+[Rosalina](https://github.com/AuroraWright/Luma3DS/wiki/Rosalina)  
 [FAQ and troubleshooting](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-troubleshooting)  
 [Credits](https://github.com/AuroraWright/Luma3DS/wiki/Credits)  
