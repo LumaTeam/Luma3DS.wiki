@@ -1,4 +1,4 @@
-Rosalina is a completely custom sysmodule with a myriad of features for both developer and end user convenience, available once the 3DS is booted. We actively take feature requests for Rosalina; if you'd like to request a feature, you can do so [here](https://github.com/AuroraWright/Luma3DS/issues/752). The status of feature requests can be found [here](https://docs.google.com/spreadsheets/d/1aQNSh173QtPeNMloFfyVbPEeWxa4Dj1vlxkO8Rg8T4g/edit?usp=sharing). 
+Rosalina is a custom sysmodule with a myriad of features for both developer and end user convenience, available once the 3DS is booted. We actively take feature requests for Rosalina; if you'd like to request a feature, you can do so [here](https://github.com/AuroraWright/Luma3DS/issues/752). The status of feature requests can be found [here](https://docs.google.com/spreadsheets/d/1aQNSh173QtPeNMloFfyVbPEeWxa4Dj1vlxkO8Rg8T4g/edit?usp=sharing). 
 
 ## 3DSX loading 
 * 3DSX files can now be loaded seamlessly, and work just like installed titles; this means you can use the Home Menu and applets while a 3DSX application is running, use the GDB stub, etc.
