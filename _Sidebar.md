@@ -1,4 +1,5 @@
 ![Logo](https://raw.githubusercontent.com/wiki/AuroraWright/Luma3DS/images/logo.png)  
+[Home](https://github.com/AuroraWright/Luma3DS/wiki)  
 [Installation and upgrade](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-upgrade)  
 [Standard features](https://github.com/AuroraWright/Luma3DS/wiki/Standard-features)    
 [Optional features](https://github.com/AuroraWright/Luma3DS/wiki/Optional-features)  
