@@ -22,9 +22,7 @@ Rosalina is a custom sysmodule with a myriad of features for both developer and 
 ## Rosalina menu 
 Rosalina has an easily accessible menu, triggered by pressing L+Down+Select (by default; the key combo trigger can be changed in the Miscellaneous options menu). Many features are available from this menu:
 
-* **Process List:** A list of running processes.
-  * Used as a selection menu when selecting which process to attach to the debugger, if it's enabled.
-  * As of Luma v9.0, certain processes can be viewed by the RAM viewer by pressing A when the desired process is highlighted. 
+* **Process List:** A list of running processes. Used as a selection menu when selecting which process to attach to the debugger, if it's enabled.
 * **Take screenshot (slow!):** As the name implies, this takes a screenshot and saves it to `/luma/screenshots`.
 * **New 3DS menu:** Allows you to enable/disable the higher clock speed and extra L2 cache available on the New 3DS/2DS even in games that would not normally support it.
   * **Note:** Some games don't work with the extra L2/clock speed and may freeze or crash. You can enable the clock increase and extra L2 cache independent of each other, so if you run into issues try disabling one or both. 
