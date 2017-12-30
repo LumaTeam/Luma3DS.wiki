@@ -1,6 +1,6 @@
 Luma3DS has various optional features that are configurable via its config menu. If this is your first time using Luma3DS or you have updated to a version of Luma3DS with a different config version, the menu will be shown automatically. Otherwise, you need to hold `Select` while turning the 3DS on with the power button to trigger the menu. Each option is explained in the config menu itself on the bottom screen when highlighted.
 
-![The Luma3DS v9.0 configuration menu](https://i.hentai.design/uploads/big/e236a46baadc739b697b49054f585ab4.png)
+![The Luma3DS v9.0 configuration menu](https://i.lolis.stream/uploads/big/faa0a4ef7400cbc822ee6e6444340296.png)
 
 ## Config Menu Options
 
