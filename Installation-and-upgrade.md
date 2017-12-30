@@ -27,7 +27,7 @@ Make sure your 3DS is connected to the internet.
 
 >"Some features that Luma3DS claims to have don't work for me!"
 
-Are you on a firmware lower than 4.0.0? Many patches done by Luma are unsupported on firmwares below 4.0.0. With boot9strap and Luma3DS, there are no consequences when updating to the latest firmware, so we highly recommend doing so. If you are on the latest firmware, please try following the documentation detailing the feature you're having issues with more closely. This documentation can be found on the [options and usage](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage), [other features and notes](https://github.com/AuroraWright/Luma3DS/wiki/Other-features-and-notes), and [Rosalina](https://github.com/AuroraWright/Luma3DS/wiki/Rosalina) pages. 
+Are you on a firmware lower than 4.0.0? Many patches done by Luma are unsupported on firmwares below 4.0.0. With boot9strap and Luma3DS, there are no consequences when updating to the latest firmware, so we highly recommend doing so. If you are on the latest firmware, please try following the documentation detailing the feature you're having issues with more closely. This documentation can be found on thr pages listed in the wiki sidebar. 
 
 ---
 
