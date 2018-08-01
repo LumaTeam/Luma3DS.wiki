@@ -4,7 +4,7 @@
 * **[Standard features](https://github.com/AuroraWright/Luma3DS/wiki/Standard-features):** Documentation of basic, default features in Luma3DS that are either always enabled or are toggled on by default. This includes things like signature check patches, region-free patches, exception/crash handlers, Rosalina, etc.
 * **[Optional features](https://github.com/AuroraWright/Luma3DS/wiki/Optional-features):** Documentation of optional features in Luma3DS that the are not on by default since they are not useful until their specific functionality is desired. This includes features such as LayeredFS and code binary patching, locale emulation, etc.
 * **[Rosalina](https://github.com/AuroraWright/Luma3DS/wiki/Rosalina):** Documentation on our custom sysmodule with many functions and features, known as Rosalina. 
-  * **[Cheat Engine](https://github.com/AuroraWright/Luma3DS/wiki/Cheats):** As of Luma3DS v9.1, Rosalina has a built in Cheat Engine compatible with Gateshark codes.
+  * **[Cheat Engine](https://github.com/AuroraWright/Luma3DS/wiki/Cheat-Engine):** As of Luma3DS v9.1, Rosalina has a built in Cheat Engine compatible with Gateshark codes.
 * **[Frequently Asked Questions (FAQ) and Troubleshooting](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-troubleshooting):** A list of questions that are often asked by users that may not be adequately explained by the feature documentation/how-to's above.
 * **[Credits](https://github.com/AuroraWright/Luma3DS/wiki/Credits):** A credits page thanking numerous users who have contributed to the project over the years. Think we missed you? Let us know!
 
