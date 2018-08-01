@@ -24,7 +24,7 @@ Rosalina has an easily accessible menu, triggered by pressing L+Down+Select (by 
 
 * **New 3DS menu:** Allows you to enable/disable the higher clock speed and extra L2 cache available on the New 3DS/2DS even in games that would not normally support it.
   * **Note:** Some games don't work with the extra L2/clock speed and may freeze or crash. You can enable the clock increase and extra L2 cache independent of each other, so if you run into issues try disabling one or both. 
-* **Cheats:** A built-in cheat engine supporting Gateshark-style cheats. [Please see the dedicated Cheat Engine page for more information.](https://github.com/AuroraWright/Luma3DS/wiki/Cheats) 
+* **Cheats:** A built-in cheat engine supporting Gateshark-style cheats. [Please see the dedicated Cheat Engine page for more information.](https://github.com/AuroraWright/Luma3DS/wiki/Cheat-Engine) 
 * **Process List:** A list of running processes. Used as a selection menu for the RAM viewer/editor and when selecting a process to attach to the debugger, if it's enabled. 
   * **RAM viewer:** By selecting a process in the Process List, you can view/edit its RAM. Note that some processes are heapless and thus the L/R heap/code switcher will not show for them.
 * **Take screenshot (slow!):** As the name implies, this takes a screenshot and saves it to `/luma/screenshots`.
