@@ -1,4 +1,4 @@
-# Cheats
+# Cheat Engine
 Gateshark cheat support is an feature in Luma3DS as of version 9.1 and later, courtesy of [**@duckbill007**](https://github.com/duckbill007). If you are familiar with Gateshark cheats, this will be fairly familiar to you, but even if you have no experience with Gateshark, this should be very simple to set up. 
 
 ## Where do I put cheats?
