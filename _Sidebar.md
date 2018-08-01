@@ -4,5 +4,6 @@
 [Standard features](https://github.com/AuroraWright/Luma3DS/wiki/Standard-features)    
 [Optional features](https://github.com/AuroraWright/Luma3DS/wiki/Optional-features)  
 [Rosalina](https://github.com/AuroraWright/Luma3DS/wiki/Rosalina)  
+[Cheat Engine](https://github.com/AuroraWright/Luma3DS/wiki/Cheats)  
 [FAQ and troubleshooting](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-troubleshooting)  
 [Credits](https://github.com/AuroraWright/Luma3DS/wiki/Credits)  
