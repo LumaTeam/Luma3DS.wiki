@@ -12,7 +12,7 @@ Cheats should be formatted with the title of the cheat in brackets, then the cod
 ![](https://i.imgur.com/sIlZnW3.png)
 
 ## How do I access cheats that I have added?
-Once you have added a cheat file with your desired cheats to the right place, simply open your game, then open [Rosalina](https://github.com/AuroraWright/Luma3DS/wiki/Rosalina) (default button combo: L+R+Select), and then choose the "Cheats" option. Then, select the cheats you want to enable.
+Once you have added a cheat file with your desired cheats to the right place, simply open your game, then open [Rosalina](https://github.com/AuroraWright/Luma3DS/wiki/Rosalina) (default button combo: L+Down+Select), and then choose the "Cheats" option. Then, select the cheats you want to enable.
 
 ### Additional information
 
