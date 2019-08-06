@@ -1,3 +1,8 @@
+### Please note that this troubleshooting page is not frequently updated. 
+
+If you have an issue you cannot solve by following the steps here, or if your issue is not mentioned here, please join the [Nintendo Homebrew](https://discord.gg/C29hYvh) discord server for further assistance.
+___
+
 ## GBA/DS games/DSiWare/Smash Bros/Monster Hunter fail to start with a black screen
 
 You haven't configured Luma3DS to work with your boot manager, please refer to [this](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-upgrade#optional-making-luma3ds-work-with-an-external-boot-manager) for instructions.
@@ -8,7 +13,7 @@ Luma3DS's automatic patching reports when a patch fails, to make it easier to ma
 
 1. Use **SELECT** to get into the Luma configuration menu, and turn on the **Enable exception handlers** option.
 2. Attempt to boot. If you see a "svcBreak" in the "loader" process, go ahead with the steps. Otherwise, you have a different issue.
-3. Get the clean system titles package from [here](http://www35.zippyshare.com/v/BLDYqY1v/file.html).
+3. Get the clean system titles package from [here](https://drive.google.com/file/d/1IWfRCgn9ZItDYcR2M70n6pN56zih4vO6/view?usp=sharing).
 4. From the package, copy `NS.cia` and the appropriate `Home Menu` cia for your region to the SD card.
 5. Create a `sysmodules` folder inside the `luma` folder, and copy `loader.cxi` from the package to it.
 6. Plug the SD in the 3DS and use **SELECT** to go to the Luma configuration menu, then check the **Enable loading external FIRMs and modules** option. Luma3DS should now be booting again.
