@@ -27,7 +27,7 @@ Rosalina has an easily accessible menu, triggered by pressing L+Down+Select (by 
 * **Cheats:** A built-in cheat engine supporting Gateshark-style cheats. [Please see the dedicated Cheat Engine page for more information.](https://github.com/AuroraWright/Luma3DS/wiki/Cheat-Engine) 
 * **Process List:** A list of running processes. Used as a selection menu for the RAM viewer/editor and when selecting a process to attach to the debugger, if it's enabled. 
   * **RAM viewer:** By selecting a process in the Process List, you can view/edit its RAM. Note that some processes are heapless and thus the L/R heap/code switcher will not show for them.
-* **Take screenshot (slow!):** As the name implies, this takes a screenshot and saves it to `/luma/screenshots`.
+* **Take screenshot:** As the name implies, this takes a screenshot and saves it to `/luma/screenshots`. [As of Luma3DS 10.2, this is no longer slow.]
 * **Debugger options:** Allows for enabling/disabling the built-in GDB stub.
 * **System configuration:** Options to modify the system state.
   * **Toggle LEDs:** The power and WiFi LEDs can be toggled on/off in this menu by pressing A. 
