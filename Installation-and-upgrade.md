@@ -9,12 +9,9 @@ start from [here](http://3ds.guide) if you do not yet have arm9loaderhax or boot
 
 ## Upgrading
 
-1. You can manually update Luma3DS by repeating "Installation" above, but we recommend using [KunoichiZ's fork of Hamcha's LumaUpdate](https://github.com/KunoichiZ/lumaupdate/releases/latest). 
-1. To install LumaUpdate, you must have [FBI](https://github.com/Steveice10/FBI) installed on your 3DS.
-1. After getting FBI, you can install LumaUpdate by navigating to Remote Install>Scan QR Code and scanning the QR code on the LumaUpdate releases page. **This requires an internet connection on your 3DS.** If you do not have one, download the CIA (or ZIP if you'd like to use the 3DSX version instead) manually and copy the CIA file to your 3DS' SD card, and install it with FBI manually.
-1. If you want to use the 3DSX version of LumaUpdate instead of the CIA, download the ZIP archive on the LumaUpdate releases page and extract the "3ds" folder to the root of your SD card. You can then launch LumaUpdate from the [Homebrew Menu](https://github.com/fincs/new-hbmenu).
-1. Once you have LumaUpdate installed, launch it from the Home Menu. To update Luma,  selecting "Install stable version" and press "A". If this is your first time using LumaUpdate, it will ask you if want to enable CTRNAND Luma updating. This is up to you, but we highly recommend enabling it. **LumaUpdate requires an internet connection on your 3DS.**
+Simply download the latest release from [the releases page](https://github.com/LumaTeam/Luma3DS/releases/latest) and replace `boot.firm` on the SD card. Auto-updaters are **not** supported.
 
+The release archive also ships the latest release of the Homebrew Menu; you might want to replace `boot.3dsx` if it is outdated.
 ## Troubleshooting
 
 >"My 3DS shows a blue light for a second or two and then turns off/shows "unsupported loader" on the screen! What do I do?!" 
