@@ -1,3 +1,5 @@
+**NOTE: This wiki is currently very outdated. Information may be missing or inaccurate.**
+
 **Welcome to the Luma3DS wiki!** Luma3DS is a custom firmware (CFW) for the 3DS. This wiki attempts to document and explain the various features implemented within it. Available pages are:
 
 * **[Installation and upgrade](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-upgrade):** How to install and/or upgrade Luma3DS.
