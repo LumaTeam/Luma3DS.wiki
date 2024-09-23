@@ -5,9 +5,23 @@
 * **[Installation and upgrade](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-upgrade):** How to install and/or upgrade Luma3DS.
 * **[Standard features](https://github.com/AuroraWright/Luma3DS/wiki/Standard-features):** Documentation of basic, default features in Luma3DS that are either always enabled or are toggled on by default. This includes things like signature check patches, region-free patches, exception/crash handlers, Rosalina, etc.
 * **[Optional features](https://github.com/AuroraWright/Luma3DS/wiki/Optional-features):** Documentation of optional features in Luma3DS that the are not on by default since they are not useful until their specific functionality is desired. This includes features such as LayeredFS and code binary patching, locale emulation, etc.
-* **[Rosalina](https://github.com/AuroraWright/Luma3DS/wiki/Rosalina):** Documentation on our custom sysmodule with many functions and features, known as Rosalina. 
+* **[Rosalina](https://github.com/AuroraWright/Luma3DS/wiki/Rosalina):** Documentation on our custom sysmodule with many functions and features, known as Rosalina.
   * **[Cheat Engine](https://github.com/AuroraWright/Luma3DS/wiki/Cheat-Engine):** As of Luma3DS v9.1, Rosalina has a built in Cheat Engine compatible with Gateshark codes.
 * **[Frequently Asked Questions (FAQ) and Troubleshooting](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-troubleshooting):** A list of questions that are often asked by users that may not be adequately explained by the feature documentation/how-to's above.
 * **[Credits](https://github.com/AuroraWright/Luma3DS/wiki/Credits):** A credits page thanking numerous users who have contributed to the project over the years. Think we missed you? Let us know!
 
 If you're having trouble understanding anything on this wiki or need help using a feature, try asking for help in the [Nintendo Homebrew Discord](https://discord.gg/C29hYvh). See an error, inaccuracy, or etc. issue on the wiki? [Let us know so we can fix it!](https://github.com/AuroraWright/Luma3DS/issues) Your help in identifying problems is much appreciated.
+
+-------------------------
+
+# Contributing
+
+Contributions are welcome!
+
+Contributions should:
+- stay in-topic, that is, about Luma3DS and its features
+- neither mention nor encourage piracy
+
+To take screenshots of Rosalina menu, see [this commit](https://github.com/LumaTeam/Luma3DS/commit/ef1773ef4ad871dc29d43865aabcd3bb82006c66).
+
+Contributions are licensed under [Creative Commons Attribution-ShareAlike](https://creativecommons.org/licenses/by-sa/4.0/) going forward.
