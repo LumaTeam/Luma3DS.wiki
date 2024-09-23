@@ -13,7 +13,7 @@ We would like to thank, in no particular order:
 - @reworks who implemented the original PIN code.
 - @subv who provided the modules patch and the SVC access patch.
 - @DarkMatterCore who provided the original code for supporting non-Gateway multiple EmuNANDs.
-- @SciresM who provided the 1.x and 2.x NATIVE_FIRM signature patch and dumped the dev unit secret sector keys.
+- @SciresM who dumped the dev unit secret sector keys.
 - @adibsurani who provided the region free Download Play patch.
 - squee666/izy who made the new icon for the project.
 - Everyone who supports the project and helps fixing bugs!
