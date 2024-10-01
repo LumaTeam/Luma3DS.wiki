@@ -9,8 +9,6 @@
   * **[Cheat Engine](https://github.com/AuroraWright/Luma3DS/wiki/Cheat-Engine):** As of Luma3DS v9.1, Rosalina has a built in Cheat Engine compatible with Gateshark codes.
 * **[Frequently Asked Questions (FAQ) and Troubleshooting](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-troubleshooting):** A list of questions that are often asked by users that may not be adequately explained by the feature documentation/how-to's above.
 
-If you're having trouble understanding anything on this wiki or need help using a feature, try asking for help in the [Nintendo Homebrew Discord](https://discord.gg/C29hYvh). See an error, inaccuracy, or etc. issue on the wiki? [Let us know so we can fix it!](https://github.com/AuroraWright/Luma3DS/issues) Your help in identifying problems is much appreciated.
-
 -------------------------
 
 # Contributing
