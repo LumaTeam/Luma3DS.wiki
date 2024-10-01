@@ -6,4 +6,3 @@
 [Rosalina](https://github.com/AuroraWright/Luma3DS/wiki/Rosalina)  
 [Cheat Engine](https://github.com/AuroraWright/Luma3DS/wiki/Cheat-Engine)  
 [FAQ and troubleshooting](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-troubleshooting)  
-[Credits](https://github.com/AuroraWright/Luma3DS/wiki/Credits)  
