@@ -5,7 +5,6 @@ Refer to [this](https://3ds.guide/a9lh-to-b9s) for information on how to update 
 start from [here](http://3ds.guide) if you do not yet have arm9loaderhax or boot9strap.
 1. Download the latest version of Luma3DS from [here](https://github.com/AuroraWright/Luma3DS/releases/latest). The file you want to download is `Luma3DSvX.X(.X).7z`, **not** `Source code (zip)` or `Source code (tar.gz)`!
 1. Extract `boot.firm` from the `Luma3DSvX.X(.X).7z` archive with a tool like [7-zip (Windows/Linux)](http://www.7-zip.org) or [Unarchiver (macOS)](https://itunes.apple.com/us/app/the-unarchiver/id425424353?mt=12) to the root of your 3DS' SD card. If your 3DS will not power on after this step or you get an "Unsupported loader" error, please try [updating boot9strap](https://3ds.guide/updating-b9s).
-1. **Optional:** Follow "Section VI - CTRNAND Luma3DS" [here](https://3ds.guide/finalizing-setup). This will allow you to boot your 3DS without having an SD card inserted.
 
 ## Upgrading
 
